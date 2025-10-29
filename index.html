@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologies Habilitadores Digitals (THD)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header-logo {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            height: 70px;
+        }
+        
+        .header-logo img {
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px 20px;
+        }
+        
+        .intro {
+            background: #f8f9fa;
+            padding: 20px;
+            border-left: 4px solid #11998e;
+            margin-bottom: 40px;
+            border-radius: 5px;
+        }
+        
+        .intro p {
+            margin-bottom: 10px;
+        }
+        
+        .technologies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .tech-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tech-card:hover {
+            border-color: #11998e;
+            box-shadow: 0 5px 20px rgba(17, 153, 142, 0.3);
+            transform: translateY(-5px);
+        }
+        
+        .tech-card h2 {
+            color: #11998e;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .tech-icon {
+            font-size: 1.8em;
+        }
+        
+        .tech-card h3 {
+            color: #38ef7d;
+            font-size: 1.1em;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        
+        .description, .applications {
+            margin-bottom: 15px;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .video-container {
+            margin-top: 20px;
+            border-radius: 5px;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .footer p {
+            font-size: 1.05em;
+            font-style: italic;
+        }
+        
+        .footer-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            flex-wrap: wrap;
+        }
+        
+        .logo-section img {
+            height: 60px;
+            opacity: 0.8;
+        }
+        
+        .license-section {
+            text-align: center;
+            font-size: 0.9em;
+        }
+        
+        .license-section a {
+            color: #11998e;
+            text-decoration: none;
+        }
+        
+        .license-section a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .technologies {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-logo">
+            <img src="LOGOCOLOR.jpg" alt="IES María Enríquez" />
+
+            </div>
+            <h1>Tecnologies Habilitadores Digitals (THD)</h1>
+            <p>Transformació digital aplicada als sectors productius</p>
+        </div>
+        
+        <div class="content">
+            <div class="intro">
+                <p><strong>¿Quines són les THD més significatives?</strong></p>
+                <p>Ha arribat el moment de conéixer en més detall eixos instruments que ens permetran aconseguir el procés de digitalització en el nostre entorn empresarial: les tecnologies habilitadores digitals.</p>
+                <p>Les THD més conegudes que poden convertir-se en una excel·lent oportunitat de ser implementades en el nostre negoci són:</p>
+            </div>
+            
+            <div class="technologies">
+                <!-- IoT -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">🌐</span>Internet de les Coses (IoT)</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com la interconnexió de dispositius i objectes, normalment a través d'internet, que ens permetran recopilar i intercanviar dades en temps real.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">En la indústria, s'utilitza per monitoritzar maquinària i optimitzar processos de producció. Els sensors en una línia de producció poden alertar sobre fallades imminents, permitint un manteniment predictiu.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/FrcmgTs7buY?start=4" title="¿Qué es el Internet de las Cosas?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- IA -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">🤖</span>Intel·ligència Artificial (IA)</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com sistemes informàtics que poden realitzar tasques que normalment requerixen intel·ligència humana, com l'aprenentatge, el raonament i la presa de decisions.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">En processos de manufactura podria optimitzar la cadena de subministrament al predir la demanda de productes abans que es produïsca.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/w-fyt4F9ce4" title="Qué es la Inteligencia Artificial y cómo funciona" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Big Data -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">📊</span>Big Data</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com la gestió i análisi de grans volums de dades que no poden ser processats per mètodes tradicionals per a extraure informació útil.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">L'análisi de dades de vendes pot ajudar a identificar patrons, definir el comportament dels consumidors i millorar l'estratègia de màrqueting.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/PXCS0LOB5qw" title="Qué es Big Data, cómo funciona y para qué sirve" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- 5G -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">📡</span>Tecnologies 5G</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com la infraestructura de tecnologia mòbil que oferix velocitats de connexió més ràpides i una latència reduïda.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">Facilita la comunicació en temps real de dades sent fonamental pel tractament de Big Data o dades rebudes des de sensors IoT en una ciutat intel·ligent.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/ACyVZWG3UoY" title="¿Qué es el 5G?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Robótica Colaborativa -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">🦾</span>Robòtica Col·laborativa</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com el conjunt de robots dissenyats per treballar junt a humans en un entorn compartit.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">Aquests robots poden realitzar tasques repetitives o perilloses, permitint que els treballadors es concentren en activitats més complexes i creatives, millorant la seguretat i eficiència.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/zyYWVucPSh8" title="Qué es la robótica y cómo nos ayudan los robots" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Blockchain -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">⛓️</span>Blockchain</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com una tecnologia de registre d'informació transparent i segura de forma no centralitzada que impedix la modificació de qualsevol d'eixos transaccions ja registrades.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">En la indústria alimentaria algunes empreses la utilitzen per conéixer l'origen dels seus productes i el recorregut en la seua cadena de distribució garantint la seua qualitat i autenticitat.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/BFdiht6uG0U" title="¿Qué es el Blockchain?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Ciberseguretat -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">🔒</span>Ciberseguretat</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com el conjunt de tecnologies i solucions dissenyades per protegir sistemes, xarxes i dades davant d'atacs cibernètics.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">La presència d'antimalware en els equipos informàtics permitirà protegir-nos d'atacs, o el xifrat de la informació bancaria al comprar a través d'una pàgina web evitarà el robatori de la mateixa.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/HJKkkaL6Trc" title="Así trabaja el ciberdelincuente ¿se lo vas a permitir?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Fabricació Additiva -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">🖨️</span>Fabricació Additiva (Impressió 3D)</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com el procés de creació d'objectes tridimensionals a partir d'un model digital utilitzant la tècnica d'anar afegint material capa per capa.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">Permet la producció personalitzada de peces mecàniques per a un automòbil o la creació de prototips de muntures de gafes per a avaluar la seua viabilitat abans d'una producció massiva.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/-sEooCnKAFQ" title="Manufactura aditiva: qué es, tecnologías y ventajas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Realitat Augmentada i Virtual -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">🥽</span>Realitat Augmentada i Virtual</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com el conjunt de tecnologies que acosten el món digital al real. La Realitat Augmentada incorpora elements virtuals a la nostra vida real, mentre que la Realitat Virtual ens provoca una immersió en un món completament virtual.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">Podem simular la presència de moble nou en casa nostra per a observar el resultat final abans de comprar-lo o simular una carrera de fórmula 1 per a comprovar la resposta del nou motor desenvolupat.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/Xy36z_v067M" title="Aplicaciones de realidad aumentada y realidad virtual" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                
+                <!-- Bessons Digitals -->
+                <div class="tech-card">
+                    <h2><span class="tech-icon">💻</span>Bessons Digitals</h2>
+                    <h3>Descripció:</h3>
+                    <p class="description">Es defineix com la possibilitat de construir un objecte digital exactament igual que un de real.</p>
+                    <h3>Aplicacions:</h3>
+                    <p class="applications">Provar una modificació tècnica en el bessó per a observar els resultats abans de la seua implementació real o poder anticipar l'desgast d'una peça d'una cadena de producció.</p>
+                    <div class="video-container">
+                        <iframe width="100%" height="200" src="https://www.youtube.com/embed/6Xg8r5BUGjA" title="¿Sabes qué son los gemelos digitales?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Totes estes tecnologies no només estan canviant la forma en que vivim i treballem, sinó que suposen un món ple de noves oportunitats per a la innovació en tots els sectors productius de la nostra societat.</p>
+            
+            <div class="footer-info">
+                <div class="logo-section">
+                    <img src="membrete.png" alt="Logos: Plan de Recuperación, FSE, Unión Europea, IES María Enríquez" />
+                </div>
+                
+                <div class="license-section">
+                    <p><strong>Llicència:</strong></p>
+                     <p style="font-size: 0.85em; margin-top: 10px;">Obra publicada amb Licència Creative Commons BY-SA 4.0</p>
+
+                    <p><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Reconeixement Compartir igual 4.0</a></p>
+                    <p><a href="https://cedec.intef.es" target="_blank">Font Recursos </a></p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
